@@ -1,13 +1,13 @@
 # Overstuffed Style Prompt
 
 ## Symptom
-The track changes genres, contains random instruments, or follows only a few words from a long prompt.
+The requested instrument appears in the wrong section, a new genre takes over, or the vocal direction changes between verses.
 
 ## Likely cause
-Too many genres, instruments, moods, references, and plot points compete at the same priority level.
+The brief gives several instruments, moods and production changes equal priority. A detailed prompt can work if the instructions agree.
 
 ## Conservative repair
-Reduce the style prompt to one genre, two instruments, one voice trait, and one emotional idea. Use `v6-mini` for a quick test.
+Underline one instruction that conflicts with the intended sound. For example, remove “full choir throughout” from a song that needs a solo verse. Keep the same lyrics, model and Variety when you retry.
 
 ## Exploratory repair
-Run the same core with `v6-wild` after removing negative references. Keep one surprising texture and rebuild with `v6`.
+Move a global instruction to a single bracketed cue, such as `[Final chorus - choir enters]`. Listen for the first choir entrance on `v6.1`. See [Failure Diagnosis](../workflows/12-failure-diagnosis.md).

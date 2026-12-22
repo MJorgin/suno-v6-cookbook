@@ -1,19 +1,30 @@
 # Model Router
 
-| Task | Start with | Reason | Next route |
-|---|---|---|---|
-| Polished text-to-song with clear lyrics and genre | `v6` | Best default for control and consistency | Compare with `v6-mini` if cost or speed matters |
-| Mood-first idea or uncertain genre | `v6-wild` | More variation and surprise | Rebuild one chosen idea with `v6` |
-| Quick scratch melody, hook, or diction test | `v6-mini` | Faster and more efficient for drafts | Promote successful structure to `v6` |
-| Replace one lyric line | `v6` | Local consistency is the priority | Simplify syllables and retry with `v6` |
-| Replace one section | `v6` | Preserves neighboring song identity | Try `v6-wild` only for a radical alternate |
-| Voice memo to song | `v6` | Balances source intent with arrangement | Use `v6-wild` for texture alternatives |
-| Image or video to music | `v6-wild` | Visual prompts benefit from broad interpretation | Use `v6` for timing and final structure |
-| Sample, isolate, or rebuild around a source | `v6` | Specificity and preservation matter | Use `v6-wild` for one reinterpretation |
-| Multiple owned-source mashup | `v6` | Needs hierarchy and coherent resolution | Wild only for transition ideas |
-| Mandarin or Cantonese polished song | `v6` | Safer diction and emotional continuity | Mini for short pronunciation tests |
-| Overstuffed or drifting prompt | `v6-mini` with a minimal prompt | Reduces variables before polish | Add details back with `v6` |
+Reviewed 2026-12-22 against Suno's [model list](https://help.suno.com/en/articles/13924737), [v6.1 FAQ](https://help.suno.com/en/articles/15140993) and [controls and credits](https://suno.com/v6.1).
 
-## Route rule
+## Start with the action and access
 
-If the request says "keep", "preserve", "replace only", or names a timestamp, default to `v6`. If it says "surprise me", "explore", "weird", or "what if", start with `v6-wild`.
+- **Existing song** — choose the [edit action](edit-and-mashup.md) first. A display correction needs no generation. For a sung change, keep the current settings unless the user asks to compare models and the editor offers a picker.
+- **Free** — recommend `v6-mini` for generation. If a requested tool is missing, give a text-only draft or a manual edit plan and explain what it cannot preserve.
+- **Pro, Premier or Platinum** — the Create picker lists all five models. Individual features can have separate access rules.
+- **Unknown plan** — state a conditional recommendation and a Free fallback in one sentence. No account details are needed.
+
+## Choose a starting point
+
+Access and the broad model descriptions above are `official`. These task choices are `official-informed`. Respect any specific model the user has chosen if available.
+
+| Start with | Goal | Listen for |
+|---|---|---|
+| `v6.1` | Follow detailed instructions, a MIDI phrase, a duet cue or a multilingual lyric | Timing, voice handoffs and clear words in the last chorus |
+| `v6.1-wild` | Explore an uncommon genre or alternate melody | A fresh hook that still fits the intended words |
+| `v6-mini` | Sketch a hook quickly or stay on Free | Line length and room to breathe |
+| `v6` | Revisit a September v6 recipe or compare it with v6.1 | How the same lyric sits against the beat |
+| `v6-wild` | Revisit an earlier Wild experiment or compare two Wild models | Differences in melody, texture and structure across takes |
+
+A previous model can reproduce the experiment's settings. Each take can still sound different. For a meaningful comparison, hold the lyrics, style, source and available controls steady and change only the model.
+
+## Controls, where available
+
+- **Variety** affects how far the style can move from the prompt. Start at 0 for a controlled style test. Raise it on the same model to explore. It cannot lock the melody or reproduce a take.
+- **Max Mode** consumes extra credits. Consider a separate on/off comparison for a long song, cover, style transfer or unstable lead vocal. Leave it off for the initial sketch.
+- Suno lists **10 credits for two songs** for a standard v6.1 generation. Images, video and Max Mode can increase the cost. Check the price shown before generating. Avoid assuming a discount for Mini, a fixed fee for edits or that a setting exists in every workflow.

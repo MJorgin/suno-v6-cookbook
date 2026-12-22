@@ -1,63 +1,36 @@
-# What Is New in Suno v6
+# Suno v6 and v6.1
 
-Last reviewed: 2026-09-11
-Primary source: [Introducing v6](https://suno.com/blog/introducing-v6)
+Last reviewed on 2026-12-22 · [Choose a model](model-router.md) · [Release history](../CHANGELOG.md)
 
-This page separates official facts from practical prompting guidance.
+## What Suno documents
 
-## T0 Official: Three Models
-
-Suno v6 is a family rather than one model:
-
-| Model | Official positioning | Practical starting use |
+| Date | Product change | How it affects a recipe |
 |---|---|---|
-| `v6` | Reliable, precise, polished flagship model for Pro and Premier | A known target, final polish, precise edits |
-| `v6-wild` | Less predictable, more varied, exploratory model for Pro and Premier | Finding unexpected textures, structures, and ideas |
-| `v6-mini` | Faster and more efficient; available to everyone | Fast drafts, cheap trials, simple ideas |
+| 2026-12-21 | [Studio 2.1](https://suno.com/blog/studio-2-1) adds Vocal Tune, Actions and Video Tracks for Premier and Platinum | Track a guide vocal with Live tuning, switch to Quality for playback or arrange music against a video timeline. |
+| 2026-12-17 | [Spin](https://help.suno.com/en/articles/15345601) brings interactive exploration to mobile | Change instrumentation or genre and save the songs you want to keep. |
+| 2026-12-14 | [v6.1 and v6.1-wild](https://help.suno.com/en/articles/15140993) join the original three models | Choose the standard model for detailed direction or Wild for a wider range of melodies. |
+| 2026-12-07 | [Edit Lyrics](https://help.suno.com/en/articles/15021953) gets a dedicated web route | Change the words on an existing song and compare two new versions. Other details can change. |
+| 2026-11-17 | [Visuals](https://suno.com/release-notes) turns a song into video | An existing song can drive the visuals. A video can also inspire a new song in Create. |
+| 2026-10-28 | [Suno MCP beta](https://suno.com/release-notes/suno-mcp-beta) connects supported assistants to Suno | Account actions and generation are separate from the cookbook’s text-only [songwriter skill](../agents/skills/suno-v6-songwriter/SKILL.md). |
+| 2026-09-09 | [The v6 launch](https://suno.com/blog/introducing-v6) introduced `v6`, `v6-wild` and `v6-mini` | Describe edits in plain language, combine sources, sample a riff, isolate a layer or use text, audio, images and video together. |
 
-The official announcement states that v6 understands more of the language and
-building blocks musicians use, including vocals, instrumentation, structure,
-mood, references, and overall feel.
+The [current model list](https://help.suno.com/en/articles/13924737) covers all five models. Suno [retired pre-v6 models](https://help.suno.com/en/articles/13924481). Older songs stay in your library. See [migration notes](v5-to-v6-migration.md) for prompts from V5 and V5.5.
 
-## T0 Official: New Creation Operations
+## Which improvements can you listen for?
 
-v6 introduces or foregrounds these operations:
+Suno reports improvements in [the v6.1 announcement](https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration). These are vendor claims. The right column proposes tests.
 
-- Edit part of an existing song using plain language.
-- Change a single lyric without rebuilding the whole song.
-- Build a mashup from multiple sources in one request.
-- Sample, isolate, and build a new beat in one workflow.
-- Create from a vibe, genre, or mix of inspirations.
-- Create with text, audio, images, and video.
+| Reported change | What to compare |
+|---|---|
+| More accurate pronunciation across languages | Keep the lyric fixed. Ask a speaker to transcribe the difficult words before showing them the text. |
+| More consistent sound later in the song | Compare the first and last chorus at similar volume. Note any new muffling or noise. |
+| More responsive bracket cues and duets | Mark exactly where a singer or instrument should enter. Count missed and extra entries. |
+| Closer following of MIDI | Compare the pitch direction and onset of a short motif with your own score. |
+| Less bleed in separated stems | Solo the same passage and note any leaked drums or vocal tails. Record the separation tool used. |
+| Greater melodic variety in v6.1-wild | Keep lyrics and style fixed. Describe each hook’s rhythm and contour before picking a favorite. |
 
-The official examples include:
+## How this cookbook uses the evidence
 
-> Change the chorus so it's sung by a gospel choir.
-
-> Take the vocals from x, drums from y, and add new lyrics about losing
-> control; make it 80s synthwave.
-
-> Sample the riff at 0:45, isolate the guitar, build a beat around it.
-
-> Make a song based on this image, this audio, and my journal entry.
-
-## T1 Official-Informed: Prompting Implication
-
-v6 prompts should describe both the desired result and the operation:
-
-- what source material to use;
-- which element to keep;
-- which element to replace or isolate;
-- where in the timeline the element occurs;
-- how the new material should relate to the original;
-- what should remain untouched.
-
-This is a shift from V5-era prompting, where most recipes focused on the Style
-box and lyrics. In v6, the edit instruction is often the most important input.
-
-## Model Rollout Note
-
-Suno says previous models will be retired as Suno moves fully onto the v6
-generation. Interface labels and plan availability may change faster than this
-repository. Check the current Suno UI before treating a screenshot or exact
-field name as permanent.
+- `official` applies to documented capabilities. A supported control does not guarantee a particular sound.
+- `official-informed` covers recipes built around those features. A specific cue, timing or Chinese pronunciation still needs a listening test.
+- The [original cases](../library/examples/) retain their September model metadata. The [new comparison protocols](listening-tests.md) are ready to run. No listening results are claimed for this release.

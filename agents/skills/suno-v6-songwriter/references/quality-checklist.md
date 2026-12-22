@@ -1,30 +1,18 @@
 # Quality Checklist
 
-Before answering, check:
+Read this before returning a brief. Skip checks that do not apply.
 
-- Model: one primary model and a reason; optional route is explicit.
-- Originality: lyrics and prompt are newly written.
-- Rights: source tasks include ownership/permission language and timestamps.
-- Safety: no named-voice cloning, private-person impersonation, unauthorized samples, or certainty-based output claims.
-- Structure: new songs include section tags; edits quote the old and new target.
-- Singability: lines are short enough for the tempo and genre; Chinese and bilingual roles are clear.
-- Production: one dominant genre, a small instrument set, and a clear energy curve.
-- Exclusions: unwanted sounds are listed separately and specifically.
-- Evidence: claims about v6 are distinguished from hypotheses.
-- Copy readiness: the user can paste the final block without editing private data.
+- **Access** — choose an available model or the exact editor action. Free uses `v6-mini`. Offer a Free fallback for unknown plans. Avoid promising editor, MIDI or Studio access from model availability alone.
+- **Access to sources** — confirm the user owns or can use each input. Include consent for private recordings, the target layer, a time or bar range where relevant, and one preservation priority. Keep private paths and identifiers out of examples.
+- **Voices** — describe timbre, range and delivery. Avoid imitation of identifiable people. Label each duet turn, language and shared line clearly.
+- **Arrangement** — name one dominant genre, a few distinct instruments and an audible change between sections. Give each bracket cue a clear job.
+- **Lyrics** — use original words or the user's cleared material. Check breath length, pronouns, transitions, stress and the repeated hook.
+- **Edit** — identify the exact occurrence to change. Keep instructions outside the sung text. For Edit Lyrics, compare both new versions with the original and check the neighboring words and melody. For a display fix, skip generation.
+- **Controls** — keep model, Variety, Max Mode and cost advice separate from the style and lyrics. Recommend changes only where supported.
+- **Copy readiness** — separate the fields, remove conflicting goals and fill in known details. Do not invent unheard timestamps or source content.
+- **Evidence** — distinguish documented capabilities from predicted outcomes. Do not report results without an attributed listening record.
+- **Iterations** — vary one thing per trial. Name the test and what to listen for. Do not spend credits or run tools.
 
-## Final prompt hygiene
+## Sample evidence note
 
-- Remove contradictory instructions.
-- Do not ask to preserve and replace the same element.
-- Limit source priorities to one or two.
-- Keep local edits local; do not restyle the whole song.
-- Offer three iterations: one line/syllable change, one arrangement change, and one model/exploration change.
-
-## Suggested evidence note
-
-Use a short final note when appropriate:
-
-```text
-Evidence: official v6 capability supports <capability>; the exact wording and genre result are an official-informed prompt and should be A/B tested in the product.
-```
+> `official` — Suno's [v6.1 FAQ](https://help.suno.com/en/articles/15140993) reports improved duet handling. `working-hypothesis` — the specific cue below may help the second singer enter after the pause. Check whether both takes put the right voice on that line.

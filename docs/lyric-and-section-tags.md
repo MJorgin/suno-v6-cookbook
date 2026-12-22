@@ -1,8 +1,21 @@
 # Lyric and Section Tags
 
-Section tags help the model map words to arrangement events. Suno interfaces
-may change, so use the conventional labels as prompting structure rather than
-assuming every label has a dedicated UI control.
+[Suno’s v6.1 release notes](https://help.suno.com/en/articles/15140993) describe improved responses to bracketed production cues. A section name tells the model where it is in the song. A cue asks for an audible event. The spellings on this page are experiments, with no guarantee that a given tag will work.
+
+## Try a two-voice exchange
+
+In Style, describe the duet as a low baritone and a clear alto over piano. In Lyrics, place each change just before the line that needs it.
+
+```text
+[Verse - baritone solo]
+I saved your place beside the stairs
+[Verse - alto solo]
+I left a light to find you there
+[Chorus - both voices together, drums enter]
+We made it home before the rain
+```
+
+Mark who sings each of the three lines and when the drums enter. If the singers overlap early, remove the drum request and try only the handoff. See [Two Platforms](../library/examples/27-two-platforms.md) for a Mandarin example and the [listening log](listening-tests.md) for scoring.
 
 ## Common Tags
 

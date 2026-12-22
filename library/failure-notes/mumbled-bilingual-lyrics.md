@@ -1,13 +1,13 @@
 # Mumbled Chinese or English Lyrics
 
 ## Symptom
-Words blur, English syllables land awkwardly, or Chinese lines lose their natural stress and vowel shape.
+A word disappears at the language switch, an English stress lands awkwardly, or a Chinese character is sung with the wrong reading.
 
 ## Likely cause
-The line has too many syllables, both languages switch inside one phrase, or dense lyrics sit on fast passing notes.
+A crowded melody leaves too little time for the switch. A word with multiple readings may also lack context.
 
 ## Conservative repair
-Shorten each line, give each phrase one breath, and keep one language dominant per section. Test diction with `v6-mini`.
+Mark the first unclear word and try the line in one language. For a Mandarin reading error, give the character more context, such as changing “行” to “行走” where the intended meaning is walking. Check the phrase again on the target model.
 
 ## Exploratory repair
-Turn the secondary language into a background answer or wordless harmony, then rebuild the lead with `v6`.
+Move the English answer to the next phrase or a backing voice. Compare with the same melody goal and fewer words. See [Chinese Singability](../workflows/11-chinese-singability.md) and [Duet Direction](../workflows/13-duet-direction.md).

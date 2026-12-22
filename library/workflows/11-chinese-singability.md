@@ -6,12 +6,11 @@ Use this for Mandarin, Cantonese, bilingual Chinese/English, or English lyrics i
 
 ## Recommended model
 
-- Default: `v6`
-- Fast diction test: `v6-mini`
+Try `v6.1` for clear diction. Use `v6-mini` for a free draft. Check the hard words again on the model you plan to keep.
 
 ## Inputs
 
-- Chinese variant: Mandarin, Cantonese, or bilingual
+- A choice of Mandarin, Cantonese or a bilingual arrangement
 - Core hook in plain language
 - Line length target
 - Pronouns and tense choices
@@ -25,7 +24,7 @@ Use this for Mandarin, Cantonese, bilingual Chinese/English, or English lyrics i
 3. Prefer common sung vocabulary over dense written phrases.
 4. Put repeated sounds in the chorus hook.
 5. Limit English inserts to short words that fit the stress pattern.
-6. Test difficult lines with `v6-mini`, then produce the polished version with `v6`.
+6. Mark the intended reading of ambiguous words in your notes. Listen back without looking at the lyrics and transcribe the first unclear phrase.
 
 ## Copy-ready template
 
@@ -67,8 +66,10 @@ Preserve the Chinese variant, repeated hook, and simple emotional sentence. Pron
 
 ## Next iteration
 
-Shorten the line, replace difficult consonant clusters, move English to a background vocal, and add section-level delivery notes.
+For a difficult Mandarin reading, change one surrounding word to make the meaning clear. For Cantonese and English, move the switch to a phrase boundary. Try [Key Counter](../examples/25-key-counter.md) or [Last Minibus](../examples/26-last-minibus.md).
 
 ## Evidence
 
-Evidence tier: `official-informed`. v6 supports language-based generation, while the singability rules are practical composition guidance requiring user testing.
+`official` — [v6.1 pronunciation improvements across languages](https://help.suno.com/en/articles/15140993).
+
+`official-informed` — The Mandarin, Cantonese and bilingual writing advice needs separate listening tests for each language.

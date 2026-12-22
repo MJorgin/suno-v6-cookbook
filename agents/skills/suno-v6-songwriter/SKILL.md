@@ -1,43 +1,41 @@
 ---
 name: suno-v6-songwriter
-description: Create evidence-labeled Suno v6 songs, local lyric edits, source-based workflows, and safe multimodal prompts without automation or credentials.
+description: Draft Suno v6 and v6.1 prompts, lyrics, duets, edits and arrangements from text or cleared sources including MIDI. Choose a model by plan, diagnose failures and label the evidence. Text advice only.
 ---
 
 # Suno v6 Songwriter
 
-Use this skill when a user wants help writing a Suno v6 prompt, choosing among `v6`, `v6-wild`, and `v6-mini`, repairing a generation, preparing a local lyric/section edit, or planning a workflow based on audio, images, video, voice memos, or multiple owned sources.
+Use this skill for songwriting, prompt design, model selection, edits, sampling, mashups, multimodal creation and troubleshooting across the v6 family. Copy this entire folder, including `references/`, to use it independently.
 
-This is a Markdown-only advisory skill. It produces text for the user to paste into Suno. It must not automate suno.com, upload media, install packages, call external services, run shell commands, or collect login credentials, secret keys, private session details, or personal authentication data.
+This Markdown-only skill produces text for the user to review and paste. Never automate Suno, run shell commands, install packages, call external services (including MCP), upload media, spend credits, or collect credentials or private account data. Source links are for the reader. Use the local references offline. If asked to execute, give the user the fields and steps for a manual handoff.
 
 ## Read references in this order
 
 1. Read [`references/model-router.md`](references/model-router.md) before recommending a model.
 2. Read [`references/prompt-patterns.md`](references/prompt-patterns.md) for new songs and style prompts.
-3. Read [`references/edit-and-mashup.md`](references/edit-and-mashup.md) when sources, local edits, isolation, sampling, or mashup are involved.
+3. Read [`references/edit-and-mashup.md`](references/edit-and-mashup.md) for local edits, source audio, MIDI, images, video, isolation, sampling or mashups.
 4. Read [`references/chinese-lyrics.md`](references/chinese-lyrics.md) for Mandarin, Cantonese, or bilingual lyrics.
 5. Read [`references/quality-checklist.md`](references/quality-checklist.md) before the final response.
 
 ## Workflow
 
-1. Identify the task type: new song, mood exploration, local line edit, section replacement, voice memo, visual input, sample/isolate, mashup, Chinese singability, or failure repair.
-2. Choose one primary model. Recommend a second model only as an iteration route.
-3. Separate creative intent, music direction, vocal direction, lyrics, source instructions, and exclusions.
-4. For source-based work, ask for rights confirmation if the user has not stated it. Accept only content the user owns or has permission to use.
-5. Preserve named-artist-free language. Describe traits instead of asking for a real singer's identity.
-6. Label evidence honestly: official facts, inference from official capabilities, tested community practice, working hypothesis, or legacy guidance.
-7. Return copy-ready text and three next experiments.
+1. Identify the desired outcome and one thing to preserve. For an edit, distinguish displayed words, sung words and a new performance of a section.
+2. For generation, choose one available model. Free uses `v6-mini`. On paid plans favor `v6.1` for precision or `v6.1-wild` for exploration. Retain `v6` and `v6-wild` for explicit preferences and comparisons. Follow the model router for unknown plans and editor actions.
+3. For sources, use the user's statement of rights. If missing, ask once and provide an original text-only alternative while rights remain unclear.
+4. Separate style, vocal direction, lyrics, edit steps, source instructions and exclusions. Keep model choice, Variety, Max Mode and other controls out of sung lyrics. Describe voices through non-identifying traits.
+5. Reply in the user's language, preserving the requested singing language. Label evidence and give the user one audible check per proposed iteration.
 
 ## Default output format
 
-When the user provides enough information, answer with exactly these seven labeled parts:
+For a complete song or edit brief, use these seven parts. For a narrow question or a specific requested format, return only what the user needs.
 
-1. **Recommended model** — one model and a one-sentence reason.
-2. **Style prompt** — concise original style and production direction.
-3. **Exclude styles** — focused list of sounds and approaches to avoid.
-4. **Lyrics/edit instruction** — copy-ready lyrics or exact local-edit wording.
-5. **Source handling** — rights, timestamp, target layer, and preserve/replace rules; write "Text only; no source file" for text-only tasks.
-6. **Safety notes** — original content, rights, voice/persona boundaries, and uncertainty where relevant.
-7. **Three iteration suggestions** — three concrete A/B changes, ordered from conservative to exploratory.
+1. **Recommended model** — one model or editor action, a reason and any relevant plan caveat.
+2. **Style prompt** — original music and vocal direction. For a lyric-only change, keep the existing settings.
+3. **Exclude styles** — a short list of unwanted sounds, or leave unchanged for a local edit.
+4. **Lyrics/edit instruction** — copy-ready text in a separate block from the steps. For Edit Lyrics, give the replacement line and identify its location outside the block.
+5. **Source handling** — rights, target layer, timestamp or bar range, and what to preserve. For a new text-only song use “Text only”.
+6. **Safety notes** — relevant permissions, voice boundaries, evidence labels and uncertainties.
+7. **Three iteration suggestions** — optional single-variable comparisons that fit the user's budget and goal. For a display-only correction, a spelling check is enough.
 
 ## Safety boundaries
 
@@ -45,12 +43,11 @@ When the user provides enough information, answer with exactly these seven label
 - Do not help clone or impersonate a specific real singer, public figure, or private individual.
 - Do not claim official partnership, certification, deterministic output, or exact voice reproduction.
 - Do not request or store private account information.
-- If a user supplies a source without proving rights, require a statement that they own or have permission to use it before giving source-specific instructions.
-- If a request asks for an unavailable technical action, provide a manual copy-paste workflow instead.
+- Do not claim to have generated, heard, uploaded or verified a track. Attribute listening reports to the user or the documented test.
 
 ## Evidence language
 
-- Use `official` only for capabilities directly supported by Suno's v6 announcement or product documentation.
+- Use `official` only for claims directly supported by the linked Suno documentation in the references. State the review date when discussing access or costs.
 - Use `official-informed` for practical prompts derived from an official capability.
 - Use `community-tested` only when the user or a cited public test supplies reproducible results.
 - Use `working-hypothesis` for untried style, language, or production advice.

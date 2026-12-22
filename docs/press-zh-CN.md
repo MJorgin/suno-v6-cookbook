@@ -1,32 +1,27 @@
-# 发布文案：Awesome Suno v6 Cookbook
+# Awesome Suno v6 Cookbook v0.2.0
 
-**Awesome Suno v6 Cookbook** 是一个开放、双语、带证据标签的 Suno v6 创作提示词菜谱。
+[English](press-en.md) · [项目主页](https://github.com/MJorgin/suno-v6-cookbook) · [更新记录](../CHANGELOG.md)
 
-项目把 v6 的新能力整理成可执行路线：模型选择、新歌提示词、局部改词、段落替换、人声备忘录、图片/视频输入、采样、隔离、自有素材 mashup、中文可唱性和失败修复。
+## 即刻或朋友圈
 
-## 内容包括
+我写了句「银行旁边的锁店」，又写了句「我问现在配行吗」。同一个「行」，Suno 能唱对几次？
 
-- 12 个端到端工作流
-- 12 个曲风提示词 Playbook
-- 24 个原创、可复制案例
-- 6 个高频失败笔记
-- 1 个无依赖、纯 Markdown 的 Agent Skill
-- 英文和中文双语入口
+这次把 Suno v6 Cookbook 更新到了 v0.2.0，给多音字、粤英混唱、双人对唱、方括号指令、改词和长歌各做了一组试听方案。还没有实测结论，欢迎带着唱错的时间点来交作业。
 
-## 为什么值得做
+https://github.com/MJorgin/suno-v6-cookbook
 
-v6 带来了更多模型和输入方式，也让提示词调试变得更复杂。这个仓库把“官方确认的能力”和“仍需试听验证的经验”分开，并明确每一步应该保留什么、替换什么，让创作者更快从想法走到可迭代成品。
+## 社区长帖
 
-## 安全立场
+### 改一个词，下一句吉他还在吗？
 
-本项目由社区独立维护，不提供上传自动化，也不接触账号信息。项目只鼓励使用自己拥有或已获许可的素材，避免未授权采样，避免冒充真实人物。
+想把歌里的一盏灯从门廊挪到走廊，英文只需要把 porch 换成 hall。用 Suno 的 Edit Lyrics 改完，原歌还在，手里多了两个新版本。该听哪里？
 
-## 链接
+我会先听 hall 唱没唱对，再听 light 的旋律，最后去听下一句的吉他。三个问题分开记，才知道这次改词保住了哪些细节。
 
-- 仓库：`MJorgin/suno-v6-cookbook`
-- 许可证：CC-BY-4.0
-- Suno 官方能力参考：https://suno.com/blog/introducing-v6
+这次更新把这样的检查写成了[六组试听方案](listening-tests.zh-CN.md)。还可以用[站台对唱](../library/examples/27-two-platforms.md)听男女声能不能轮流唱四句，或者用[尾班小巴](../library/examples/26-last-minibus.md)听粤语切回英文时有没有吞字。
 
-## 推荐短文
+现在库里有 18 个工作流、12 份曲风指南、36 个原创案例和 12 篇失败诊断。免费用户可以从一段[普通话副歌](../library/examples/35-kettle-hook.md)开始。写歌 Skill 依然只提供文字，另附官方 MCP 的可选接入指南。
 
-我做了一个 Awesome Suno v6 Cookbook：12 个工作流、12 个曲风 Playbook、24 个原创案例、6 个失败笔记，还有一个纯 Markdown 的 Suno v6 写歌 Skill。双语、带证据标签，重点关注原创、安全和可迭代。
+目前还没有实测数据。欢迎提交模型、参数和每一版的时间点，失败样本也很有用。公开反馈只需要文字记录，请保留好私人录音和账号信息。
+
+项目由社区独立维护，文字采用 [CC BY 4.0](../LICENSE) 许可。

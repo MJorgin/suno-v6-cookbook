@@ -6,7 +6,7 @@ Playful, high-density electronic pop built from bright synths, exaggerated vocal
 
 ## Default model
 
-`v6-wild` for experimentation, then `v6` to make the chaos coherent.
+`v6.1-wild` for experimentation, then `v6.1` to make the chaos coherent.
 
 ## Useful descriptors
 

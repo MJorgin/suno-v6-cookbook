@@ -6,8 +6,7 @@ Use this to build a new beat or arrangement around an owned riff, loop, melodic 
 
 ## Recommended model
 
-- Default: `v6`
-- Experimental flip: `v6-wild`
+Start with `v6.1` to describe exactly where a riff belongs. For a looser interpretation of the same phrase, try `v6.1-wild`.
 
 ## Inputs
 
@@ -22,8 +21,8 @@ Use this to build a new beat or arrangement around an owned riff, loop, melodic 
 1. Use only audio you own, created, or have permission to sample and transform.
 2. Isolate the best timestamp and describe it in words.
 3. State whether the source should remain recognizable or act as a hidden texture.
-4. Build the beat around one source function: hook, rhythm, bass, atmosphere, or call-and-response.
-5. Ask for original drums, bass, and surrounding arrangement rather than a soundalike of an existing track.
+4. Give the source one job, such as carrying the hook or answering the bass.
+5. Ask for original drums, bass and supporting parts. Listen for whether the kick and the riff land on the same beat after each repeat.
 
 ## Copy-ready template
 
@@ -55,8 +54,10 @@ Preserve one source feature with intent. If pitch, rhythm, and timbre are all fo
 
 ## Next iteration
 
-Shorten the sample, specify its bar placement, and choose one preservation target instead of several.
+If timing slips, move the source boundary to the first attack and keep the tempo fixed. If another part competes with the riff, try [Isolate and Rebuild](./09-isolate-and-rebuild.md).
 
 ## Evidence
 
-Evidence tier: `official` for sampling and rebuild capabilities described in the v6 announcement; `official-informed` for clearance and prompt structure.
+`official` — [v6 creation tools](https://suno.com/blog/introducing-v6) and the [current models](https://help.suno.com/en/articles/13924737).
+
+`official-informed` — The template and listening checks are practical suggestions.

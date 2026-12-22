@@ -6,7 +6,7 @@ Sophisticated but relaxed music with harmonic color, soft swing or bossa groove,
 
 ## Default model
 
-`v6` for harmony and vocal balance; `v6-wild` only for subtle harmonic alternatives.
+`v6.1` for harmony and vocal balance. Try `v6.1-wild` only for subtle harmonic alternatives.
 
 ## Useful descriptors
 

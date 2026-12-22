@@ -6,25 +6,23 @@ Use this when you have a mood, scene, visual reference, playlist feeling, or emo
 
 ## Recommended model
 
-- Exploration: `v6-wild`
-- Polished realization: `v6`
-- Quick scratch: `v6-mini`
+For a range of melodies, start with `v6.1-wild`. For a tighter brief, try `v6.1`. On Free, use `v6-mini` for both steps.
 
 ## Inputs
 
 - A scene or emotional contrast
-- Genre neighborhood and sonic palette
+- One genre and a pair of instruments
 - Language preference
 - Whether the result should be instrumental, vocal-forward, or humming-led
 - A short list of unwanted clichés
 
 ## Recipe
 
-1. Describe the scene using concrete nouns and motion: rain, neon, subway, sunrise, empty room, crowded highway.
-2. Name one genre and one production lane.
-3. State the energy curve: calm build, sudden lift, constant tension, or gentle descent.
-4. Ask `v6-wild` for three short mood variants.
-5. Select the strongest variant and rebuild it with clearer lyrics and structure using `v6`.
+1. Describe the scene in motion, such as rain sliding down the windows of a night bus.
+2. Name one genre and a production detail, such as a dry room or a long reverb tail.
+3. Choose how the energy changes, such as a quiet build followed by a sudden lift.
+4. Compare the same brief across takes before changing the mood words.
+5. Describe the best detail in one line and use it in a [refinement pass](./03-wild-to-flagship-refinement.md).
 
 ## Copy-ready template
 
@@ -56,12 +54,14 @@ Preserve the scene, central emotion, and energy curve when moving from wild expl
 - The output is atmospheric but has no song form.
 - Too many visual details become random sound effects.
 - The result sounds like a generic stock mood track.
-- `v6-wild` produces a strong texture but unusable structure.
+- `v6.1-wild` produces a strong texture but unusable structure.
 
 ## Next iteration
 
-Keep only one signature texture from the wild result, add a verse/chorus form, and let `v6` produce a tighter arrangement.
+Keep only one signature texture from the wild result, add a verse/chorus form, and listen for a stronger refrain. If you prefer ingredient controls, try [Spin](./18-spin-exploration.md).
 
 ## Evidence
 
-Evidence tier: `official-informed`. The exploratory behavior follows the official positioning of `v6-wild`; the refinement step uses the steadier flagship model.
+`official` — [v6 creation tools](https://suno.com/blog/introducing-v6) and the [current models](https://help.suno.com/en/articles/13924737).
+
+`official-informed` — The template and listening checks are practical suggestions.

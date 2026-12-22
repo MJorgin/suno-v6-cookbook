@@ -2,63 +2,53 @@
 
 ## When to use
 
-Use this when an entire verse, pre-chorus, chorus, bridge, or outro is weak while the rest of the song is worth keeping.
+A chorus needs a new lift or a bridge needs a different arrangement. To change just the words, start with [Lyric Micro-Edit](./04-lyric-micro-edit.md).
 
 ## Recommended model
 
-- Controlled replacement: `v6`
-- Radical alternative section: `v6-wild`, then `v6`
+Use **Replace Section** on a paid plan. Where a model choice is offered, try `v6.1` for a specific change. Keep the original for comparison.
 
 ## Inputs
 
-- Target section
-- Existing lyrics if available
-- Narrative job of the new section
-- Maximum line count and line length
-- Transition points into and out of the section
+- A song you own or have permission to edit
+- A target passage and the musical events at its boundaries
+- The new lyrics, if needed, and one arrangement change
 
 ## Recipe
 
-1. Identify the section's job: introduce tension, lift energy, reveal a twist, or close the story.
-2. Write the new section separately before requesting the edit.
-3. Match the neighboring section's language and syllable density.
-4. Request replacement of only the named section.
-5. Ask `v6` to preserve the preceding transition, following section, vocal identity, and production.
+1. Find the song in Library or Create. Open **… → Edit → Replace Section**.
+2. Highlight the intended range. Check whether a pickup syllable or sustained note crosses the selection.
+3. Change only the selected lyrics if needed. In a prompt field, describe the musical change. Keep production instructions out of the sung text.
+4. Recreate the section and compare both takes. Check the bar before the edit and the bar after it.
+5. Choose a take and listen to the resulting complete song. Pay attention to the lead voice and the timing of the next downbeat.
 
 ## Copy-ready template
 
+Try this as a replacement prompt in the Song Editor. Keep the existing lyrics in the lyrics field.
+
 ```text
-Replace one section only.
-
-Target section: <section name>
-Section job: <what this section must accomplish>
-New section lyrics:
-[<Section>]
-<line>
-<line>
-
-Preserve:
-- The lead voice and singing language
-- All lyrics outside the target section
-- Tempo, key, instrumentation, and production style
-- Natural transition from <previous section> into <section> and into <next section>
+Open the second chorus with piano and one close lead voice.
+Bring in brushed drums after the second line.
+Double the last word in harmony, then leave the pickup into the bridge clear.
+Keep the verse tempo and key.
 ```
 
 ## What to preserve
 
-Keep the song's existing voice, harmonic world, and section boundaries. The replacement should sound like the same recording session.
+Protect the phrase leading into the chorus and the first beat of the bridge. Keep the rest of the arrangement unchanged for the first attempt.
 
 ## Failure signals
 
-- The replacement creates a second genre.
-- The new section introduces unexplained characters or facts.
-- The transition ignores the previous melody.
-- The chorus becomes less repetitive and therefore less hook-like.
+- A breath or pickup is cut in half.
+- The new section jumps in volume or tempo.
+- The singer changes at the edit boundary.
 
 ## Next iteration
 
-Reduce the section to its strongest two lines, specify the energy level at the boundary, and regenerate with `v6`.
+Move just one boundary to a quieter beat and retry with the same words. If the section fits but the hook still feels flat, try [Weak Chorus Hook](../failure-notes/weak-chorus-hook.md). For a timed eight-bar example, see [Breakwater Bridge](../examples/36-breakwater-bridge.md).
 
 ## Evidence
 
-Evidence tier: `official-informed`, extending v6's local editing capability from single lines to a clearly bounded section.
+`official` — [Replace Section](https://help.suno.com/en/articles/3271873), [Song Editor](https://help.suno.com/en/articles/6141505) and [paid editing tools](https://suno.com/tools/song-maker).
+
+`official-informed` — The selection and transition checks are listening suggestions.

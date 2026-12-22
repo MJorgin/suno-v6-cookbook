@@ -6,7 +6,7 @@ Soft, imperfect, intimate music built on mellow chords, dusty drums, quiet vocal
 
 ## Default model
 
-`v6-mini` for quick sketches, then `v6` for a balanced finished version.
+`v6-mini` for quick sketches, then `v6.1` for a balanced finished version.
 
 ## Useful descriptors
 

@@ -6,7 +6,7 @@ A sleek city-pop-influenced blend of Cantonese melody, modern synth bass, polish
 
 ## Default model
 
-`v6` for Cantonese phrasing and controlled production; `v6-wild` for synth texture experiments.
+`v6.1` for Cantonese phrasing and controlled production. Try `v6.1-wild` for synth texture experiments.
 
 ## Useful descriptors
 
@@ -30,7 +30,7 @@ Overly long Cantonese lines, retro synth presets without a modern beat, harsh au
 
 ## Chinese/English notes
 
-Write for sound first. Check that final particles and rhyme words land in singable positions. English words should be short and rhythmically locked to the synth groove.
+Write for sound first. Check that final particles and rhyme words land in singable positions. Try a short response that fits the groove, then check the first Cantonese word after the switch. See [Last Minibus](../examples/26-last-minibus.md).
 
 ## Mini recipe
 

@@ -6,9 +6,7 @@ Use this when a result is wrong but the cause is unclear. Diagnose one variable 
 
 ## Recommended model
 
-- Isolation test: `v6-mini`
-- Controlled repair: `v6`
-- Directional alternative: `v6-wild`
+Start on the same model that produced the failure. If you switch from `v6` to `v6.1` to test diction, keep the words and controls fixed. On Free, compare one prompt change at a time on `v6-mini`.
 
 ## Inputs
 
@@ -19,34 +17,37 @@ Use this when a result is wrong but the cause is unclear. Diagnose one variable 
 
 ## Recipe
 
-1. Classify the failure: lyric, vocal, arrangement, style adherence, or source edit.
-2. Remove half of the style descriptors and run a minimal prompt.
-3. Change only one variable: lyrics, model, source range, genre, voice, or structure.
-4. Compare the minimal result with the original result.
-5. Reintroduce one useful descriptor at a time.
-6. Use `v6-wild` only when the controlled version is correct but creatively boring.
+1. Identify a single problem and its timestamp. Save the original prompt, model, source and settings.
+2. Pick a [failure note](../failure-notes/) and choose one repair. Predict what should change at that timestamp.
+3. Compare the original with a new take. Log the actual timestamp of the corresponding phrase, since the new performance may run at a different speed.
+4. Check an untouched section for unwanted changes. Include misses and mixed results.
+5. Repeat within your budget or mark the result inconclusive. Return to the baseline before testing a different variable.
+
+### Pick the closest symptom
+
+| If you hear… | Start here |
+|---|---|
+| Unwanted changes of style | [Genre drift](../failure-notes/genre-drift.md) · [Overstuffed style prompt](../failure-notes/overstuffed-style-prompt.md) · [Wrong model choice](../failure-notes/wrong-model-choice.md) |
+| The wrong words or singer | [Mumbled bilingual lyrics](../failure-notes/mumbled-bilingual-lyrics.md) · [Lyric edit mismatch](../failure-notes/lyric-edit-mismatch.md) · [Duet role swap](../failure-notes/duet-role-swap.md) |
+| A hook that disappears | [Weak chorus hook](../failure-notes/weak-chorus-hook.md) · [Late-song drift](../failure-notes/late-song-drift.md) |
+| Unexpected changes to a source | [Source edit overreach](../failure-notes/source-edit-overreach.md) · [Stem bleed](../failure-notes/stem-bleed.md) |
+| Notes or accents out of time | [MIDI drift](../failure-notes/midi-drift.md) · [Video sync](../failure-notes/video-sync.md) |
 
 ## Copy-ready template
 
+Use this in your listening notes.
+
 ```text
-Diagnose and repair one failure at a time.
-
-Failed goal:
-<what the result should have done>.
-
-Main failure type:
-<lyric / vocal / arrangement / style adherence / source edit>.
-
-Minimal repair prompt:
-Create an original <language> <genre> song about <one idea>.
-Lead voice: <one trait>.
-Core instruments: <two instruments max>.
-Lyrics:
-[Chorus]
-<simple hook>
-
-Do not add:
-<the descriptors that may be causing drift>.
+Date and task:
+Source and permission, if applicable:
+Baseline model, mode and Variety:
+Original prompt and lyrics:
+Problem phrase and timestamp:
+One change:
+Expected audible difference:
+Observed difference in each take:
+Unwanted changes outside the target:
+Decision: keep / revert / inconclusive
 ```
 
 ## What to preserve
@@ -56,14 +57,16 @@ Preserve the diagnosis record. Knowing which variable changed the result is more
 ## Failure signals
 
 - Every new prompt changes five variables.
-- The prompt contains more than three genres.
+- Several genres compete for the same section.
 - Source instructions ask to preserve and replace the same element.
 - A local edit is used to solve a global arrangement problem.
 
 ## Next iteration
 
-Create a three-row test matrix: model, prompt length, and source/lyric change. Keep every other variable fixed.
+If the repair is ambiguous, repeat with the same settings. If the result is technically correct but too predictable, test `v6.1-wild` separately. See [Wrong Model Choice](../failure-notes/wrong-model-choice.md).
 
 ## Evidence
 
-Evidence tier: `working-hypothesis`, based on conservative prompt-debugging practice and the official model distinctions.
+`official` — [Suno model distinctions](https://help.suno.com/en/articles/13924737).
+
+`working-hypothesis` — The template and listening checks are practical suggestions.

@@ -1,49 +1,57 @@
 # Chinese Lyrics
 
-## Core rules
+Suno reports improved multilingual pronunciation and duet handling in the [v6.1 FAQ](https://help.suno.com/en/articles/15140993). The language-specific techniques below are `working-hypothesis`. They need listening tests with speakers of the target language.
 
-- State Mandarin, Cantonese, or bilingual before writing.
-- Keep each line around one breath and one image.
-- Prefer natural spoken word order over dense written Chinese.
-- Put the emotional keyword near a phrase ending or repeated note.
-- Use simple pronouns and consistent tense.
-- Spell numbers as words when singing them is important; avoid long number strings.
-- Treat punctuation as a breath cue. Use commas for short lifts and periods for phrase endings.
-- Limit English inserts to short rhythm sounds unless the user is intentionally writing bilingual pop.
+## Mandarin
 
-## Mandarin ballad pattern
+- State the singing language separately from the writing system. A lyric in traditional characters can be sung in Mandarin or Cantonese.
+- Keep one breath and one image per line. Read the line aloud over the intended pulse.
+- Give ambiguous characters context. For example, use “我还书那天” for returning a book or “我还在等你” for still waiting. If a pronunciation fails, try a synonym with the same meaning.
+- Write numbers as they should be sung. Let the strongest word land near a sustained note.
 
 ```text
-[Verse]
-<seven to ten characters: concrete image>
-<seven to ten characters: emotional reaction>
+[Verse - Mandarin]
+我还书那天又下雨
+你在门口抖开伞
 [Chorus]
-<repeatable phrase>
-<repeatable phrase with a small variation>
+我还在等你
+等那阵雨过去
 ```
 
-## Cantonese electropop pattern
+Listen for huán in “还书” and hái in “还在”. Keep the pronunciation notes outside the lyric block. If the first reading fails, try “送书回去那天又下雨” and recheck the extra syllable.
 
-- Write by sound, not only by meaning.
-- Keep ending particles and rhyme words in stable melodic positions.
-- Prefer concise hook lines that leave space for synth gaps.
-- Avoid forcing Mandarin syntax into Cantonese lyrics.
+## Cantonese and English duet
 
-## Bilingual hook pattern
+Use natural Cantonese word order. Check that the melody leaves room for the tones, especially on the hook. Put the English answer after a breath and keep the roles distinct.
+
+**Style**
 
 ```text
-<short Chinese emotional phrase>
-<one or two English syllables as answer>
-<short Chinese emotional phrase>
-<one or two English syllables as answer>
+Soft Cantopop duet, 86 BPM, electric piano and a muted bass pulse.
+The low alto sings Cantonese. The airy tenor answers in English.
+Alternate solo lines until the final English refrain in unison.
 ```
 
-Keep one language dominant in each section. Do not switch languages inside a fast phrase unless the user explicitly wants that effect.
+**Lyrics**
 
-## Diction repair
+```text
+[Alto - Cantonese]
+尾班車就嚟開
+[Tenor - English]
+Wait for me
+[Alto - Cantonese]
+我喺月台等你
+[Tenor - English]
+I can see you
+[Both - English]
+Wait for me
+```
 
-1. Shorten the line.
-2. Move difficult consonant clusters to a slower note.
-3. Make English a background answer.
-4. Add one delivery cue, such as "whispered", "open vowel", or "spoken softly".
-5. Test with `v6-mini`, then polish with `v6`.
+Check the first English entry, the return to Cantonese and the last shared line. If voices overlap, try a longer solo phrase before asking for a different voice. For a single singer, remove the second role and put the English answer at the end of each section.
+
+## Repair one variable at a time
+
+1. Mark the failing word and its occurrence. Keep the model fixed while comparing two lyric variants.
+2. Try a shorter line, a clearer word or a slower note. Pick one change per take.
+3. For an existing song, follow [Edit Lyrics](edit-and-mashup.md) and compare the neighboring line too.
+4. For a model comparison, restore the same words and settings. On paid plans compare `v6` with `v6.1`. On Free compare lyric variants within `v6-mini`.

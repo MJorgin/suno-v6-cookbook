@@ -1,52 +1,66 @@
 # Prompt Patterns
 
-## Four-part new-song prompt
+Suno's [v6.1 FAQ](https://help.suno.com/en/articles/15140993) describes closer adherence to detailed prompts, MIDI and bracketed production cues. The wording below is `official-informed`. Exact cue labels and results remain untested.
+
+## Give each field a job
+
+For a new song, summarize the scene in one sentence. Supply separate blocks when the interface offers separate fields. Keep all control settings and editorial notes outside the lyrics.
+
+**Style**
 
 ```text
-Creative intent:
-<one sentence: story, scene, and emotional arc>
+Midtempo indie folk, 92 BPM. A dry upright piano carries the verse.
+Brushed drums enter at the chorus. Warm, low alto singing in English,
+close to the mic. Add a quiet lower harmony on the final line only.
+```
 
-Music direction:
-<genre>, <tempo>, <two to four instruments>, <production texture>, <energy curve>
+**Exclude styles**, if available
 
-Vocal direction:
-<language>, <tone>, <delivery>, <harmony approach>
+```text
+Arena drums, synth leads, long vocal echoes
+```
 
-Lyrics:
+**Lyrics**
+
+```text
 [Verse]
-<original lines>
-[Chorus]
-<repeated hook>
+We put the chairs up two by two
+You left a light above the till
 
-Exclude:
-- <unwanted sound>
-- <unwanted vocal approach>
+[Chorus - brushed drums enter]
+Save me the seat beside the door
+[Low harmony joins]
+I'm coming back for one song more
 ```
 
-## Better descriptor shape
+## Duets
 
-- Use concrete sound: "warm upright piano", "soft brushed drums", "glassy synth arpeggio".
-- Use one dominant genre. A second genre should be an accent, not another full arrangement.
-- Give the chorus a repeatable title phrase.
-- Put negative instructions under `Exclude`, not scattered through the style paragraph.
-- Keep each verse line to one image or one thought.
-
-## Common reductions
-
-| Overstuffed idea | Cleaner version |
-|---|---|
-| Synthwave plus trap plus jazz plus orchestra | Synthwave with one muted brass accent in the bridge |
-| Emotional, cinematic, huge, tiny, aggressive, soft | Quiet verse, widescreen but controlled chorus |
-| Many instruments named at once | Two core instruments plus one accent |
-| Named performer comparison | Neutral voice traits and era/production language |
-
-## Exploration to refinement
-
-Ask `v6-wild` one bounded question. Carry only one answer into `v6`:
+Assign a timbre and language to each singer in the style. Repeat the same role labels at the turns in the lyrics. Put one clear instruction at each transition. See the [Cantonese and English example](chinese-lyrics.md).
 
 ```text
-Exploration question: <one question>
-Hard boundaries: <language, genre, hook, tempo, voice>.
-After exploration, use only: <one idea>.
-Rebuild a polished song with `v6` and preserve the boundaries.
+[Verse 1 - alto solo]
+I kept the ticket from the fair
+[Verse 2 - tenor solo]
+I still remember what you wore
+[Chorus - both voices in unison]
+Meet me by the painted horses
+When the lights come on once more
 ```
+
+If both voices enter too early, test one change. Extend the first solo by two lines before changing the voice labels. Check whether the tenor waits for verse two.
+
+## Long songs
+
+Give the last chorus a recognizable anchor, such as the opening two lines and a piano figure. Name one deliberate change, such as adding a harmony. Compare the first and last choruses for intelligibility, timbre and loss of detail. Try Max Mode separately only if available and the extra cost fits the user's budget.
+
+## Exploration and repair
+
+| Symptom | One experiment |
+|---|---|
+| Every take feels too similar | Raise Variety on the same model, where available |
+| A Wild take has one useful idea | Describe that idea explicitly in a new `v6.1` prompt, e.g. a half-time bridge with handclaps |
+| The style drifts | Set Variety to 0 if available, or remove one competing genre |
+| A chorus cue is ignored | Move the single most important cue immediately above the intended line |
+| A named performer is the only direction | Translate the reference into tempo, vocal texture, register and production era |
+
+Use `v6.1-wild` for a melody exploration if available. On Free, try a second `v6-mini` draft with one changed arrangement detail. Do not assume one generation carries audio or context into the next.

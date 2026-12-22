@@ -6,24 +6,23 @@ Use this to combine two or more cleared sources, such as your own stems, voice m
 
 ## Recommended model
 
-- Default: `v6`
-- Unexpected combination: `v6-wild`, followed by `v6`
+Start with `v6.1` when each source has a precise role. To explore a surprising transition, try `v6.1-wild` on a separate pass.
 
 ## Inputs
 
 - Two or more sources you own or have rights to use
 - The role of each source
-- Hierarchy: lead, support, transition, texture, or answer
+- A clear lead and a supporting part
 - Genre and tempo target
 - Sections where each source should appear
 
 ## Recipe
 
-1. Confirm every source is owned or cleared; do not upload commercial releases or ripped audio.
+1. Confirm every source is owned or cleared. Keep commercial releases and ripped audio out of the upload.
 2. Assign each source a single role.
 3. Name the dominant source so the arrangement has a center.
 4. Define where each source enters and exits.
-5. Ask `v6` to create original connecting material and a unified mix.
+5. Ask for original connecting material. Check the first overlap in isolation, then listen through the full transition.
 
 ## Copy-ready template
 
@@ -46,7 +45,7 @@ Create original transitions and supporting parts. Resolve key, tempo, and emotio
 
 ## What to preserve
 
-Preserve source roles and hierarchy, not every available detail. A mashup needs a clear lead.
+Keep the lead identifiable during the first overlap. Give the supporting part its own space during a gap in the lead.
 
 ## Failure signals
 
@@ -61,4 +60,6 @@ Reduce to one dominant source and one supporting source, assign them to differen
 
 ## Evidence
 
-Evidence tier: `official` for multimaterial mashup support; `official-informed` for rights, hierarchy, and arrangement guidance.
+`official` — [v6 creation tools](https://suno.com/blog/introducing-v6) and the [current models](https://help.suno.com/en/articles/13924737).
+
+`official-informed` — The template and listening checks are practical suggestions.

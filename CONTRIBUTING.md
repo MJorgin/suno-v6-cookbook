@@ -16,7 +16,7 @@ Thank you for helping improve the cookbook. The project is most useful when cont
 - Commercial song lyrics or close rewrites of copyrighted lyrics.
 - Pirated audio, ripped music, unauthorized samples, or private recordings.
 - Instructions for cloning a named singer, public figure, or private individual.
-- Browser automation, API clients, upload tools, credential collection, or package-manager setup for v0.1.
+- Browser automation, API clients, upload tools, credential collection or runtime dependencies. Keep optional MCP guidance separate from the text-only skill.
 - Claims of official partnership, certification, deterministic generation quality, or exact voice reproduction.
 - Affiliate links, promotional spam, or generated low-effort list padding.
 
@@ -30,11 +30,18 @@ Use one of the supported labels:
 - `working-hypothesis`
 - `legacy-v5`
 
-Official facts should link to Suno's announcement, help center, release notes, or product documentation. Community-tested submissions should describe the model, date, prompt shape, result, and what changed between attempts.
+Link product facts to Suno's announcement, help center, release notes or product documentation. State when you checked access or costs.
+
+## Report a listening test
+
+1. Choose a [case](docs/example-index.md) and copy the [blank listening record](docs/listening-tests.md#blank-listening-record) into an issue or pull request. A Free-plan test of one prompt change on `v6-mini` is welcome.
+2. Record which settings you could see, which input changed, the number of requests, the outcome of every take and a timestamp for each reported problem. Include unsuccessful and inconclusive attempts.
+3. Use aliases for private files. Keep credentials, private links and personal recordings out of the report.
+4. Before setting `verified: true` or labeling a case `community-tested`, link the reproducible test in its Evidence section. Documented failures are useful. Planned comparisons stay unverified.
 
 ## Adding an example
 
-Every file in `library/examples/` must include these frontmatter fields:
+Use the [case schema](docs/case-schema.md) and add a row to the [example index](docs/example-index.md). Every file in `library/examples/` must include these frontmatter fields.
 
 ```yaml
 id:
@@ -55,7 +62,7 @@ The body must include: Goal, Model, Inputs, Style Prompt, Exclude Styles, Lyrics
 
 ## Source-based contributions
 
-For audio, image, video, voice memo, sample, isolation, or mashup cases:
+For audio, MIDI, image, video, voice memo, sample, isolation or mashup cases, follow the [source guidelines](docs/safety-and-copyright.md).
 
 - state that the source is owned or licensed;
 - use fictional file names rather than uploading private media;
@@ -75,7 +82,7 @@ For audio, image, video, voice memo, sample, isolation, or mashup cases:
 ## Pull request checklist
 
 - [ ] Relative links resolve.
-- [ ] Required counts and headings pass the documented static checks.
+- [ ] Check counts and headings against the [release checklist](docs/launch-kit.md). Update both READMEs and the card if the totals change.
 - [ ] New examples use complete frontmatter and unique kebab-case IDs.
 - [ ] Source cases include rights language.
 - [ ] No private media, credentials, cookies, or personal data are committed.

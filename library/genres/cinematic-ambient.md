@@ -6,7 +6,7 @@ Slow, spacious music for image, memory, tension, or atmosphere where texture and
 
 ## Default model
 
-`v6-wild` for texture and `v6` for controlled scene timing.
+`v6.1-wild` for texture and `v6.1` for controlled scene timing.
 
 ## Useful descriptors
 

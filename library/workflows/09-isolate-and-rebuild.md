@@ -6,8 +6,7 @@ Use this when a source contains one useful layer, such as a vocal, guitar, synth
 
 ## Recommended model
 
-- Default: `v6`
-- Experimental reconstruction: `v6-wild`
+For a separate audio part, start with **Get Stems** where available. For an original arrangement inspired by a layer, try a `v6.1` prompt. The music model and the stem separation tool have different jobs.
 
 ## Inputs
 
@@ -19,11 +18,11 @@ Use this when a source contains one useful layer, such as a vocal, guitar, synth
 
 ## Recipe
 
-1. Confirm source rights and identify the target layer.
-2. State the timestamp and whether the desired layer is melody, rhythm, harmony, or timbre.
-3. Name the layers to ignore: crowd noise, drums, bass, pads, background vocals, or effects.
-4. Describe the new supporting arrangement as original material.
-5. Generate a controlled version with `v6`; use `v6-wild` only for a reinterpretation.
+1. Confirm source rights and note a passage where the target layer is easy to hear.
+2. To extract a part, open the song menu in Library, choose **Get Stems**, select a split type and check the price before extracting. In Studio, use **Split Stems** on an audio clip.
+3. Solo the result during a pause in the target part. Check for leftover voices, drum attacks and room noise.
+4. For a new arrangement, use the cleared part as a source, or attach the cleared original and identify the layer and timestamp in plain language.
+5. Compare the result with the source. If you need an exact recorded part, keep that audio available for mixing.
 
 ## Copy-ready template
 
@@ -45,7 +44,7 @@ Keep the target layer recognizable, but all supporting music should be new.
 
 ## What to preserve
 
-Preserve the useful layer and its intended timing or pitch. Replace unrelated layers deliberately rather than asking for a vague remix.
+Decide whether the instrument itself or only its rhythm must remain recognizable. Compare both the solo part and the final mix.
 
 ## Failure signals
 
@@ -56,8 +55,10 @@ Preserve the useful layer and its intended timing or pitch. Replace unrelated la
 
 ## Next iteration
 
-Tighten the timestamp, choose one layer, and state whether recognition or transformation is the priority.
+For a noisy extraction, see [Stem Bleed](../failure-notes/stem-bleed.md). If the part is clean but gets buried, remove one competing instrument from the new arrangement.
 
 ## Evidence
 
-Evidence tier: `official` for v6 isolation and rebuilding capabilities; `official-informed` for the controlled rebuild pattern.
+`official` — [Get Stems and Split Stems](https://help.suno.com/en/articles/13925185), the [updated separator](https://suno.com/release-notes/v6-1-based-on-your-feedback) and [plain-language isolation](https://suno.com/blog/introducing-v6).
+
+`official-informed` — The template and listening checks are practical suggestions.

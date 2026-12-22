@@ -6,7 +6,7 @@ Bright, personal guitar-and-synth pop with conversational lyrics, tidy hooks, an
 
 ## Default model
 
-`v6` for a polished first pass; `v6-wild` for unusual instrumentation or structural surprises.
+`v6.1` for a polished first pass. Try `v6.1-wild` for unusual instrumentation or structural surprises.
 
 ## Useful descriptors
 

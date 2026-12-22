@@ -6,7 +6,7 @@ Retro-futuristic electronic music with neon atmosphere, motorik drums, arpeggiat
 
 ## Default model
 
-`v6-wild` for texture first, then `v6` for structure and vocal control.
+`v6.1-wild` for texture first, then `v6.1` for structure and vocal control.
 
 ## Useful descriptors
 

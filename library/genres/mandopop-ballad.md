@@ -6,7 +6,7 @@ Emotionally clear, melody-forward Chinese pop built around intimate verses and a
 
 ## Default model
 
-`v6` for pronunciation and emotional continuity; `v6-mini` only for fast line-length tests.
+Try `v6.1` for a first take with detailed vocal direction. On Free, use `v6-mini` and check difficult words with the [Mandarin example](../examples/25-key-counter.md).
 
 ## Useful descriptors
 
@@ -46,4 +46,4 @@ Original Mandarin ballad about <situation>. Warm piano and subtle pads in the ve
 
 ## Evidence
 
-Evidence tier: `official-informed`. Genre guidance is practical composition advice; model choice reflects v6's stability and language generation capabilities.
+Evidence tier: `official-informed`. Suno reports [improved pronunciation across languages](https://help.suno.com/en/articles/15140993). The specific Mandarin phrasing advice still needs listening tests.

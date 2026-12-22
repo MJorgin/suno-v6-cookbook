@@ -6,7 +6,7 @@ Rhythm-first music built on strong 808 motion, sparse melodic loops, confident c
 
 ## Default model
 
-`v6` for beat/vocal balance; `v6-wild` for experimental ad-libs and darker textures.
+`v6.1` for beat/vocal balance. Try `v6.1-wild` for experimental ad-libs and darker textures.
 
 ## Useful descriptors
 

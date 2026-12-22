@@ -6,8 +6,7 @@ Use this when a visual asset provides the mood, pacing, color palette, scene, or
 
 ## Recommended model
 
-- First interpretation: `v6-wild`
-- Controlled final version: `v6`
+Try `v6.1-wild` for a loose interpretation or `v6.1` for a written arrangement. A song with an image or video input can cost extra Song credits. Check the estimate before generating.
 
 ## Inputs
 
@@ -20,10 +19,10 @@ Use this when a visual asset provides the mood, pacing, color palette, scene, or
 ## Recipe
 
 1. Confirm rights to the image or video and avoid private footage unless everyone depicted permits the use.
-2. Name three visual elements: light, motion, and emotional subject.
-3. State whether the output should follow cuts, ambient movement, or inner emotion.
-4. Use `v6-wild` for two broad interpretations.
-5. Select one and use `v6` for melody, structure, and production control.
+2. Describe the light, movement and emotional focus of the scene.
+3. Choose one goal, such as matching the pace of movement or conveying inner emotion.
+4. Attach the visual in Create and describe your musical goal. Compare the opening pulse and the change at the main turning point.
+5. For exact cut timing, use [Studio Video Tracks](./16-studio-video-scoring.md) to align the music manually.
 
 ## Copy-ready template
 
@@ -44,7 +43,7 @@ Do not add literal sound effects unless they are subtle and musical.
 
 ## What to preserve
 
-Preserve the visual mood and pacing logic rather than asking for a literal sonic copy of every object on screen.
+Keep the visual mood and pacing. For example, a slow pan could suggest a sustained string line.
 
 ## Failure signals
 
@@ -59,4 +58,6 @@ Remove object-by-object descriptions, keep one visual metaphor, and specify a cl
 
 ## Evidence
 
-Evidence tier: `official` for image/video multimodal input; `official-informed` for the two-stage interpretation workflow.
+`official` — [v6.1 visual inputs and credit costs](https://suno.com/v6.1).
+
+`official-informed` — The template and listening checks are practical suggestions.

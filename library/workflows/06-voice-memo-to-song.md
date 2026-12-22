@@ -6,8 +6,7 @@ Use this to turn a hummed melody, sung fragment, phone recording, or rough instr
 
 ## Recommended model
 
-- Default: `v6`
-- Texture exploration: `v6-wild`
+Try `v6.1` for a specific phrase or `v6.1-wild` for different backing arrangements.
 
 ## Inputs
 
@@ -20,10 +19,10 @@ Use this to turn a hummed melody, sung fragment, phone recording, or rough instr
 ## Recipe
 
 1. Confirm that you own or have rights to the recording and that it contains no unauthorized third-party performance.
-2. Trim the memo to the clearest phrase before upload if your Suno workflow supports file selection.
-3. State the exact timestamp and the element to preserve.
+2. Save the clearest phrase as a separate file. Keep the original recording available for comparison.
+3. State the timestamp relative to the file you attach. A trimmed file has a new starting point.
 4. Separate source attributes from new production choices.
-5. Start with `v6`, then use `v6-wild` only for alternative arrangements.
+5. Listen for the same phrase entrance, contour and held notes. Compare a second arrangement only after identifying which detail matters most.
 
 ## Copy-ready template
 
@@ -41,12 +40,12 @@ Do not preserve:
 
 Target:
 <language>, <genre>, <structure>, <vocal direction>, <instrumentation>.
-The final result should feel like a finished song, not a field recording.
+Build a studio arrangement with a clear lead.
 ```
 
 ## What to preserve
 
-Preserve the identifiable melodic or rhythmic intent, not room noise, distortion, or accidental conversation.
+Keep the melodic or rhythmic intent. Leave room noise, distortion and accidental conversation out of the upload.
 
 ## Failure signals
 
@@ -57,8 +56,10 @@ Preserve the identifiable melodic or rhythmic intent, not room noise, distortion
 
 ## Next iteration
 
-Narrow the source timestamp, name one element to preserve, and provide corrected lyrics in brackets.
+If the model invents words, provide the corrected lyrics as plain lines under a section cue. Use brackets for directions. If the performance is hard to hear, try [MIDI to Song](./14-midi-to-song.md) with your own transcription.
 
 ## Evidence
 
-Evidence tier: `official` for multimodal/source-based creation; `official-informed` for rights and timestamp guidance.
+`official` — [v6 creation tools](https://suno.com/blog/introducing-v6) and the [current models](https://help.suno.com/en/articles/13924737).
+
+`official-informed` — The template and listening checks are practical suggestions.

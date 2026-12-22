@@ -2,50 +2,48 @@
 
 ## When to use
 
-Use this workflow when you need fresh ideas first, but want the final result to be controlled, polished, and repeatable.
+A Wild take has one idea worth keeping, such as a syncopated guitar answer, but you want a more restrained arrangement.
 
 ## Recommended model
 
-- Divergence: `v6-wild`
-- Convergence: `v6`
+Try `v6.1-wild` for ideas, then `v6.1` for a detailed arrangement. Use `v6-wild` → `v6` to revisit an older recipe. On Free, test two different briefs on `v6-mini`.
 
 ## Inputs
 
 - One creative question
-- A boundary list of elements that must not change
+- The musical details you want to keep
 - Three or fewer wild directions
 - Lyrics or thematic notes
 
 ## Recipe
 
-1. Ask `v6-wild` a single question, such as "what is an unexpected bridge for this song?"
-2. Generate two or three alternatives.
-3. Label each result by the one idea worth preserving: rhythm, instrument, harmony, hook, or story twist.
-4. Rewrite the chosen idea in concise prompt language.
-5. Pass the idea to `v6` with explicit preservation rules.
+1. Pick one open question, such as what instrument could answer the lead at the end of the verse.
+2. Generate a few alternatives within your budget. Keep any take you might want to use as a source.
+3. Name the best detail precisely, including the instrument, rhythm and section.
+4. Write a second brief that includes the chosen detail and the elements you want to keep.
+5. If the exact melody matters, work from an existing recording you own or have rights to adapt. Text alone cannot transfer a take into another model.
 
 ## Copy-ready template
 
+**Exploration pass**
+
 ```text
-I will use a wild exploration first, then a polished realization.
+Create an original bossa nova song in Portuguese about a street market at closing time.
+Keep the nylon-string guitar pulse and quiet lead vocal.
+Try an unexpected instrumental answer after each verse.
+```
 
-Exploration question for v6-wild:
-What is a surprising but coherent <section/instrument/arrangement> idea for a song about <theme>?
+**Refinement pass**, assuming you picked a clarinet answer
 
-Hard boundaries:
-- Keep <language>
-- Keep <genre core>
-- Keep <emotional arc>
-- Do not change <hook or melody identity>
-
-Refinement instruction for v6:
-Use only this idea from the exploration: <one chosen idea>.
-Build a polished original song around it while preserving <boundary list>.
+```text
+Portuguese bossa nova with steady nylon-string guitar and a quiet lead.
+Give the clarinet a two-beat descending answer at the end of each verse.
+Leave the chorus free of instrumental fills so the title words stay clear.
 ```
 
 ## What to preserve
 
-Carry over one idea only. Preserving every wild result usually creates arrangement drift.
+Carry over the strongest idea. Keep the words and tempo stable so you can hear how the new detail fits.
 
 ## Failure signals
 
@@ -55,8 +53,10 @@ Carry over one idea only. Preserving every wild result usually creates arrangeme
 
 ## Next iteration
 
-Reduce the wild contribution to one section or one instrument, then run `v6` again with a shorter prompt.
+If the clarinet masks the hook, shorten its answer to one beat. See [Tin Roof Bossa](../examples/32-tin-roof-bossa.md) for an example of choosing one detail from a Wild take.
 
 ## Evidence
 
-Evidence tier: `official-informed`, based on the official distinction between the predictable flagship route and the more exploratory `v6-wild` model.
+`official` — [v6 creation tools](https://suno.com/blog/introducing-v6) and the [current models](https://help.suno.com/en/articles/13924737).
+
+`official-informed` — The template and listening checks are practical suggestions.

@@ -1,8 +1,33 @@
-# Suno v6 Prompt Anatomy
+# Suno v6 and v6.1 prompt anatomy
 
-A complete v6 recipe has four layers.
+For a first draft, describe the music and the voice. Add a source instruction only when you have something to preserve. With [v6.1](https://help.suno.com/en/articles/15140993), you can also place a production cue directly before the line where the change should happen.
 
-## 1. Creative Intent
+## A short example you can paste
+
+**Style**
+
+```text
+Late-night acoustic pop, 76 BPM. Low clear alto, fingerpicked guitar.
+Keep the verses close and dry. Widen the last chorus with soft harmonies.
+```
+
+**Lyrics**
+
+```text
+[Verse - guitar alone under the lead]
+Your ticket stayed inside my coat
+The station clock was running slow
+[Chorus - brushes enter]
+I missed the last train home
+[Final chorus - add a soft harmony]
+I missed the last train home
+```
+
+Listen for the first brush stroke and the first harmony. If both arrive too early, remove the harmony cue on the next take and check the drums alone. This is a `working-hypothesis`. See the [bracket cue comparison](../library/examples/28-silent-stairs.md).
+
+## Four decisions behind a prompt
+
+### 1. Creative Intent
 
 Describe the song's purpose, story, and emotional trajectory.
 
@@ -12,7 +37,7 @@ The emotion moves from restrained doubt in verse one to tender certainty in
 the final chorus.
 ```
 
-## 2. Music Direction
+### 2. Music Direction
 
 Use objective musical language:
 
@@ -29,7 +54,7 @@ in verse two, soft brushed drums entering before chorus, intimate close vocal,
 gentle string pad only under the final chorus.
 ```
 
-## 3. Vocal Direction
+### 3. Vocal Direction
 
 Describe voice and delivery rather than asking for a named person:
 
@@ -44,7 +69,7 @@ Female lead, clear mid-alto, gentle breath at verse starts, controlled and
 intimate rather than belting; subtle doubled harmonies only in the chorus.
 ```
 
-## 4. Edit or Source Instruction
+### 4. Edit or Source Instruction
 
 For source-based workflows, be explicit:
 
@@ -80,5 +105,16 @@ short reverb, sparse verse and wider synth-pad chorus.
 Avoid: distorted guitars, rap, choir, aggressive EDM drop.
 ```
 
-Keep exclusions specific and short. Use the Exclude Styles field when available
-rather than packing many "no" statements into the main style prompt.
+Keep exclusions specific and short. Use the Exclude Styles field when available.
+
+## One change per take
+
+For [Variety and Max Mode](https://suno.com/v6.1), check which settings your current route exposes. Record the starting settings before trying these separate comparisons.
+
+| Question | Keep fixed | Change | Check |
+|---|---|---|---|
+| Does the style drift? | Model, lyrics, prompt and Max | Current Variety vs 0 | Is the guitar still the main instrument? |
+| Is the second voice late? | Style, model and controls | Move one [duet cue](lyric-and-section-tags.md) just before the response | Who sings the first word? |
+| Does the final chorus lose clarity? | Model, full lyrics, arrangement and Variety | Standard vs Max, if the extra credits are acceptable | Compare the same line early and late in the song |
+
+For a lyric change to a recording you already like, start with [Edit Lyrics](../library/workflows/04-lyric-micro-edit.md). Keep production instructions out of the replacement words.

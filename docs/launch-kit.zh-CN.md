@@ -1,136 +1,26 @@
-# GitHub 发布包
+# GitHub 发布清单
 
-本页用于准备公开仓库 `MJorgin/suno-v6-cookbook`。所有设置都可以手动完成，不需要自动化或账号授权。
+[English](launch-kit.md) · [更新记录](../CHANGELOG.md) · [中文发布文案](press-zh-CN.md) · [英文发布文案](press-en.md)
 
-## 仓库字段
+## v0.2.0
 
-| 字段 | 建议内容 |
-|---|---|
-| 仓库名 | `suno-v6-cookbook` |
-| 简介 | `A bilingual, evidence-labeled Suno v6 cookbook for prompts, local edits, multimodal workflows, and rights-safe original music.` |
-| Website | v0.1 先留空；以后有文档站再填写 |
-| Social preview | 上传 [`../assets/social-card.png`](../assets/social-card.png)，尺寸 1280×640 |
-| Wiki | 关闭 |
-| Projects | 关闭 |
-| Issues | 开启 |
-| Discussions | 维护精力足够后开启；首发前可以先关闭 |
+**Suno v6.1 Cookbook — Control, Exploration & Agent Workflows**
 
-## Topics
+发布说明见[更新记录](../CHANGELOG.md)。首发文案和初版案例保存在 [v0.1.0 快照](https://github.com/MJorgin/suno-v6-cookbook/tree/v0.1.0)。
 
-建议使用这些 Topics：
+## 发布前核对
 
-```text
-suno
-suno-v6
-ai-music
-music-generation
-prompt-engineering
-awesome-list
-multimodal
-agents
-agent-skills
-songwriting
-chinese
-mandopop
-markdown
-creative-ai
-```
+1. 从[中文](../README.zh-CN.md)和[英文](../README.md)首页各打开一个新歌案例、一次改词和一组试听，检查链接、页内跳转和封面。
+2. 核对 [18 个工作流](edit-and-mashup-workflows.md)、[12 份曲风指南](genre-playbook.md)、[36 个案例和 12 篇诊断](example-index.md)。六组试听方案单独计数。
+3. 按[案例格式](case-schema.md)检查字段和唯一 ID。旧案例保留原模型记录。标记为已验证的案例必须能查到测试记录。本版尚无实测数据。
+4. 单独复制[写歌 Skill](../agents/skills/suno-v6-songwriter/)及五份参考资料，检查离线链接。确认目录内仅有 Markdown。[可选 MCP 指南](suno-mcp.zh-CN.md)应放在该目录之外。
+5. 执行 `git diff --check` 和 `git diff --cached --check`。逐项检查新增文件、目标提交、远端主分支和版本标签。
+6. 让版本标签指向已检查的提交。发布后复核 GitHub Release、标签、主分支、首页链接和统计数字。
 
-## 首发设置顺序
+## 仓库信息
 
-1. 推送仓库后确认 README 首屏卡片正常显示。
-2. 上传 1280×640 Social Preview。
-3. 保持非官方声明在首屏可见位置。
-4. 创建置顶 issue：`What Suno v6 workflow should we document next?`
-5. 首次公开推送后创建轻量文档 Release：`v0.1.0`。
-6. README 顶部保留中英双入口，方便中文和海外用户分流。
+沿用 `MJorgin/suno-v6-cookbook`。简介与推荐 Topics 见[英文清单](launch-kit.md#repository-details)。封面是由 [SVG 源码](../assets/social-card.svg)导出的 [1280 × 640 PNG](../assets/social-card.png)。
 
-## Release 标题
+## 发布后
 
-```text
-v0.1.0 — Bilingual Suno v6 Cookbook
-```
-
-## Release 文案
-
-```markdown
-## Awesome Suno v6 Cookbook v0.1.0
-
-- 12 个工作流：创作、局部改词、多模态输入、采样、隔离、mashup、中文可唱性和失败诊断
-- 12 个曲风提示词 Playbook
-- 24 个原创、可复制案例
-- 6 个高频失败笔记
-- 1 个无依赖、纯 Markdown 的 Agent 写歌 Skill
-- 英文和中文双入口
-- 使用证据标签区分官方能力和仍需试听验证的实践假设
-- 为素材类工作流提供权利与安全边界
-
-这是独立社区项目，不是 Suno 官方资源。
-```
-
-## 英文发布帖
-
-详见 [English Launch Kit](./launch-kit.md#english-launch-posts)。
-
-## 中文发布帖
-
-### 即刻
-
-```text
-给 Suno v6 做了一个开源 Cookbook。
-
-里面有 12 个工作流、12 个曲风 Playbook、24 个原创可复制案例、6 个失败修复笔记，还有一个无依赖的 Suno v6 写歌 Skill。
-
-重点不是堆提示词，而是把 v6 / v6-wild / v6-mini 怎么选、局部改词、人声备忘录、图片/视频转音乐、采样隔离、自有素材 mashup、中文可唱性和失败诊断讲清楚。每个案例都标了证据等级，也明确了素材权利边界。
-
-英文主入口 + 中文入口：MJorgin/suno-v6-cookbook
-```
-
-### 小红书
-
-标题：
-
-```text
-Suno v6 不会写提示词？我整理了一套开源菜谱
-```
-
-正文：
-
-```text
-最近 Suno v6 更新后，模型、素材输入和局部编辑方式都变多了。
-
-我整理了一个开源 Cookbook：
-
-1. v6 / v6-wild / v6-mini 怎么选
-2. 12 个从灵感到改歌的工作流
-3. 12 个曲风提示词 Playbook
-4. 24 个原创可复制案例
-5. 6 个常见翻车修复笔记
-6. 一个纯 Markdown、无依赖的写歌 Skill
-7. 中文、粤语、双语歌词可唱性建议
-
-里面也特别强调：只用自己拥有或已获授权的素材，不做未授权采样，不冒充真实歌手。
-
-适合想认真玩 AI 音乐、又不想靠玄学抽卡的人。
-```
-
-### 微信群 / 朋友圈
-
-```text
-我做了一个 Suno v6 开源 Cookbook：工作流、曲风 Playbook、原创案例、失败修复和写歌 Skill 都配齐了。中英双语，带证据标签，也写清了素材版权边界。仓库：MJorgin/suno-v6-cookbook。
-```
-
-## 发布节奏
-
-| 时间 | 动作 |
-|---|---|
-| 第 0 天 | 发布仓库、上传社交卡片、设置 Topics、创建 `v0.1.0` Release |
-| 第 0 天 | 发即刻/朋友圈中文短帖，以及英文 X/Threads 帖子 |
-| 第 1 天 | 以创作者身份发 HN/Reddit，重点征求工作流反馈 |
-| 第 2–3 天 | 回复 issue，把真实翻车案例沉淀成新的失败笔记 |
-| 第 1 周 | 补 1 个 `community-tested` 案例，记录模型、日期、提示词和结果 |
-| 第 2 周 | 发后续内容：“Suno v6 最常见的 5 类提示词翻车与修复” |
-
-## 传播重点
-
-这个项目的差异点不是“又一个提示词列表”，而是模型路由、局部编辑、多模态素材、中文可唱性、证据标签、版权边界和无服务/无凭据 Agent Skill 的组合。
+通过[试听反馈模板](../.github/ISSUE_TEMPLATE/listening-test.md)收集结果。按案例、日期和模型整理反馈，保留失败和无法判断的样本。能够复现后，在案例的 Evidence 段落链接原始记录。

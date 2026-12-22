@@ -1,13 +1,13 @@
 # Genre Drift
 
 ## Symptom
-The result starts as one genre and becomes another, or the instrumentation contradicts the requested mood.
+The track starts as an acoustic ballad and becomes dance pop when the chorus arrives.
 
 ## Likely cause
-The prompt names multiple genres without hierarchy, or a second genre is described using full-band details instead of one accent.
+The prompt names several genres as equal influences, or the chorus request changes the drums, tempo and bass together.
 
 ## Conservative repair
-Name one dominant genre and keep it in the first sentence. Reduce the second influence to one rhythm, instrument, or section.
+Keep one genre in the opening line. Move the second influence to a single instrument, such as a brushed shaker in the chorus. Keep the same model. For a separate test, set [Variety](https://suno.com/v6.1) to 0 where available.
 
 ## Exploratory repair
-Generate the dominant genre cleanly with `v6`; use `v6-wild` for a single fusion bridge, then decide whether the experiment deserves a separate track.
+Try a single fusion bridge on `v6.1-wild`. Bring back one detail, such as the guitar rhythm, in a controlled [refinement](../workflows/03-wild-to-flagship-refinement.md).

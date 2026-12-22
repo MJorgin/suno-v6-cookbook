@@ -6,7 +6,7 @@ Story-first music built on acoustic instruments, natural room sound, singable me
 
 ## Default model
 
-`v6` for narrative consistency; `v6-mini` can test melody and lyric density.
+Try `v6.1` for a detailed narrative or `v6-mini` for a quick check of melody and lyric density.
 
 ## Useful descriptors
 

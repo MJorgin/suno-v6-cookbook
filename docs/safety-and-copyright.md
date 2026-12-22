@@ -39,9 +39,13 @@ Avoid prompts that ask for a specific real person's exact voice, a performer
 impersonation intended to deceive listeners, or a named artist's unreleased
 material.
 
+## Optional connections
+
+The [songwriter skill](../agents/skills/suno-v6-songwriter/SKILL.md) only drafts text. The separate [Suno MCP guide](suno-mcp.md) describes an optional, user-authorized service. A connected assistant can take actions in your account and spend credits. Review the files, requested action, cost and visibility before approving a run. Do not include private links, login details or unlicensed material in public test logs.
+
 ## Source Material
 
-Mashup, sampling, isolation, image, video, and voice-memo workflows assume the
+Mashup, sampling, isolation, MIDI, image, video, and voice-memo workflows assume the
 user owns the source or has the necessary rights. Do not upload:
 
 - commercial recordings or stems ripped from released songs;

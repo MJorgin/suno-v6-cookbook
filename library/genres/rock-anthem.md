@@ -6,7 +6,7 @@ Guitar-driven, large-stage song with a strong riff, forward momentum, and a chor
 
 ## Default model
 
-`v6`; use `v6-wild` only for a stranger riff or bridge.
+`v6.1`, with `v6.1-wild` only for a stranger riff or bridge.
 
 ## Useful descriptors
 

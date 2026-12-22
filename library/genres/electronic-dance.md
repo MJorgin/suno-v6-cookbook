@@ -6,7 +6,7 @@ High-energy, club-ready electronic music built for build, release, repetition, a
 
 ## Default model
 
-`v6` for arrangement control; `v6-wild` for riser, texture, and drop variations.
+`v6.1` for arrangement control. Try `v6.1-wild` for riser, texture, and drop variations.
 
 ## Useful descriptors
 

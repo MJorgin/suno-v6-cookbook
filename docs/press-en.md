@@ -1,32 +1,21 @@
-# Launch Note: Awesome Suno v6 Cookbook
+# Awesome Suno v6 Cookbook v0.2.0
 
-**Awesome Suno v6 Cookbook** is an open, bilingual, evidence-labeled cookbook for creating music with Suno v6.
+[中文](press-zh-CN.md) · [Project](https://github.com/MJorgin/suno-v6-cookbook) · [What changed](../CHANGELOG.md)
 
-The project helps creators move beyond trial-and-error prompting by organizing v6 into practical routes: model selection, first-song prompts, local lyric edits, section replacement, voice memos, visual inputs, sampling, isolation, owned-source mashups, Chinese singability, and failure repair.
+## Short post
 
-## What is inside
+I wrote a Suno v6.1 duet set on opposite train platforms. Can the singers trade four lines and meet in unison? Try the prompt and score each handoff. It’s one of six listening tests in the updated cookbook.
 
-- 12 end-to-end workflow recipes
-- 12 genre prompt playbooks
-- 24 original copy-ready examples
-- 6 focused failure notes
-- 1 dependency-free Markdown agent skill
-- Bilingual English and Chinese entry points
+https://github.com/MJorgin/suno-v6-cookbook
 
-## Why it matters
+## Community post
 
-Suno v6 introduces more ways to create and edit, but more model choices and input types can also make prompts harder to debug. The cookbook makes those capabilities easier to approach by separating official facts from practical hypotheses and by showing creators what to preserve at each step.
+**Can v6.1 follow a duet, a drum entrance and a one-word edit?**
 
-## Safety stance
+I’ve updated the independent Awesome Suno v6 Cookbook with 18 workflows, 12 genre guides, 36 original examples and 12 troubleshooting notes. The English and Chinese entry points include a Free-plan path, a text-only songwriter skill and a separate guide to Suno’s official MCP connection.
 
-The project is independent and community maintained. It does not provide upload automation or account access. It encourages creators to use only material they own or have permission to use, avoid unauthorized samples, and avoid requests that impersonate real people.
+If you try one example, I’d love to hear where it breaks. In [Two Platforms](../library/examples/27-two-platforms.md), the alto and baritone trade four lines before joining in the chorus. In [Porch Light Edit](../library/examples/29-porch-light-edit.md), one word changes. Does the next guitar phrase change too?
 
-## Links
+The [six listening protocols](listening-tests.md) include scoring sheets. We have no listening data for this release yet. Please include the model, settings and timestamps for each take, even if it fails. Keep private recordings and account details out of public reports.
 
-- Repository: `MJorgin/suno-v6-cookbook`
-- License: CC-BY-4.0
-- Official Suno capability reference: https://suno.com/blog/introducing-v6
-
-## Suggested short post
-
-Just shipped Awesome Suno v6 Cookbook: 12 workflows, 12 genre playbooks, 24 original examples, failure notes, and a Markdown-only Suno v6 songwriter skill. Bilingual, evidence-labeled, and focused on safe original creation.
+The project is independent of Suno. Text is available under [CC BY 4.0](../LICENSE).

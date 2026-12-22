@@ -1,32 +1,51 @@
-# Suno v6 Model Router
+# Which Suno model should I use?
 
-Use this as a starting point, not a guarantee.
+[中文速查](../README.zh-CN.md#如何选模型) · [Model changes](what-is-new-in-v6.md) · [Listening tests](listening-tests.md)
 
-| Task | First choice | Alternative | Why |
-|---|---|---|---|
-| Clear genre, clear lyrics, polished first result | `v6` | `v6-mini` | Precision and consistency matter |
-| Explore an unusual combination | `v6-wild` | `v6` | Wild is designed for less predictable results |
-| Fast scratch melody or rough hook | `v6-mini` | `v6` | Faster iteration before spending premium generations |
-| Replace one lyric line | `v6` | `v6-mini` | Local consistency matters |
-| Replace one section while preserving the rest | `v6` | `v6-wild` for a radical section | The default goal is controlled preservation |
-| Turn a voice memo into a full arrangement | `v6` | `v6-wild` for texture | Keeps the melodic intent easier to compare |
-| Turn an image or video into mood music | `v6-wild` | `v6` | Visual prompts often benefit from broad interpretation |
-| Sample a timestamp and isolate an instrument | `v6` | `v6-wild` for reinterpretation | Source extraction and rebuild need specificity |
-| Mashup multiple owned sources | `v6` | `v6-wild` | Multiple preservation rules benefit from the flagship model |
-| Chinese ballad or dense Chinese lyrics | `v6` | `v6-mini` for drafts | Pronunciation and emotional continuity need the safer default |
-| Prompt is overstuffed or the result drifts | `v6-mini` with a shorter prompt | `v6` after simplification | Reduce variables before asking for a polished result |
-| First result is too conventional | `v6-wild` | — | Use wild as a variation engine |
-| Wild result is promising but messy | `v6` | — | Rebuild the best idea with a precise final prompt |
+**Free plan** — Start with `v6-mini`. Try a short verse and chorus, listen for one problem, then revise that part. You can stay on mini for the whole song.
 
-## Two-Model Loop
+**Pro, Premier or Platinum** — Start with `v6.1` for a written arrangement or `v6.1-wild` for melodic alternatives. The original v6 pair is still available. Check the model picker on Create. Tools such as Studio have separate access rules.
 
-For ambitious songs, a strong default loop is:
+Model access and positioning are [documented by Suno](https://help.suno.com/en/articles/13924737), checked 2026-12-22. The starting points below are cookbook recommendations (`official-informed`).
 
-1. `v6-mini` for a cheap structural draft.
-2. `v6-wild` for two or three directional variations.
-3. Pick the strongest hook, arrangement, or texture.
-4. Rewrite a precise `v6` prompt with only the winning elements.
-5. Use local edit instructions for final line and section changes.
+| Model | Reach for it when… | First thing to check |
+|---|---|---|
+| `v6.1` | You have a melody, specific production cues or two vocal parts | Did the second voice enter on the right line? |
+| `v6.1-wild` | You want alternative hooks, unusual textures or a niche genre | Which melody is worth repeating? |
+| `v6-mini` | You want a fast sketch or are on Free | Does the chorus fit into one breath per line? |
+| `v6` | You are revisiting a September recipe or comparing versions | Can you hear the same problem on both versions? |
+| `v6-wild` | You want a reference point for an older Wild experiment | How much do the melodies vary across takes? |
 
-Do not ask one model to preserve everything and surprise you at maximum
-intensity. Those goals conflict; split them into separate generations.
+## Start with the task
+
+| Goal | First move | Listen or look for |
+|---|---|---|
+| Finish a song from your own lyrics | [Text to song](../library/workflows/01-text-to-song.md) on `v6.1` | The hook survives the final chorus |
+| Find an unfamiliar sound | [Explore then refine](../library/workflows/03-wild-to-flagship-refinement.md) on `v6.1-wild` | Pick one feature you can describe in words |
+| Improve Chinese phrasing | [Chinese lyrics](chinese-lyrics.md) on `v6.1` | A polyphonic character, line ending or language switch |
+| Alternate two voices | [Duet direction](../library/workflows/13-duet-direction.md) on `v6.1` | Each voice sings its own line before joining |
+| Develop a memo or score | [Voice memo](../library/workflows/06-voice-memo-to-song.md) or [MIDI](../library/workflows/14-midi-to-song.md) on `v6.1` | The motif, rhythm and first downbeat |
+| Interpret a photo or video | [Visual inspiration](../library/workflows/07-image-or-video-to-music.md) on `v6.1-wild` | The music follows the intended mood |
+| Rebuild a part or combine sources | [Isolation](../library/workflows/09-isolate-and-rebuild.md) or [mashup](../library/workflows/10-owned-source-mashup.md) on `v6.1` | Each source has one clear job |
+| Fix a drifting arrangement | [Failure diagnosis](../library/workflows/12-failure-diagnosis.md) on the same model | Change one cue or setting at a time |
+
+A model change creates another opportunity for variation. Rewriting a Wild prompt on the standard model does **not** transfer its melody. If you need a specific take, keep that audio and start the edit from it.
+
+## When a tool matters more than the model
+
+| What needs changing? | Where to start | What happens |
+|---|---|---|
+| Words people hear | [Edit Lyrics](https://help.suno.com/en/articles/15021953) on web | Revise the lyrics in Advanced. Compare two new versions with the original, including neighboring lines. |
+| Sound of one region | [Replace Section](https://help.suno.com/en/articles/6141505) in the editor, where available | Select the region, preview alternatives and listen across both joins. |
+| Text people read | [Edit Displayed Lyrics](https://suno.com/release-notes/edit-lyrics-are-available-from-within-the-song-page) | Correct the displayed words. The recording stays the same. |
+| Timing against a picture cut | [Studio video scoring](../library/workflows/16-studio-video-scoring.md) | Line up picture and music on the timeline in Studio 2.1. |
+| A video for a finished song | [Visuals](../library/workflows/17-song-to-visuals.md) | Plan scenes around an existing track. |
+| A new direction on mobile | [Spin](../library/workflows/18-spin-exploration.md) | Explore variations using controls instead of drafting a text prompt. |
+
+## Control a variable before switching models
+
+- **Variety** affects how far the style can move from your prompt. Try 0 for a reference take, then increase only Variety. A setting of 0 does not make the audio deterministic.
+- **Max Mode** uses more credits. For long songs, covers, style transfer or vocal continuity, try a standard pass first. If you test Max, keep the model and lyrics fixed.
+- **Cost**. Suno lists 10 credits for a standard v6.1 generation of two songs. Images, video and Max can increase the cost. Speed alone does not establish a per-song discount for mini. Check the displayed cost before generating.
+
+See [Suno’s v6.1 controls and pricing FAQ](https://suno.com/v6.1) and [v6 FAQ](https://help.suno.com/en/articles/13924481). For a model comparison, leave both controls unchanged and use the [six listening protocols](listening-tests.md).
